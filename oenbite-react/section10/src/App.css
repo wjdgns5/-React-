@@ -1,0 +1,9 @@
+.App {
+  display: flex; /* 자식 요소들의 배치를 조금 더 유연하게 해주는 속성 */
+  flex-direction: column; /* 배치 방향을 "열" 기준으로 한다. */
+  gap: 10px; /* 요소들 간의 간격이 10px 만큼 벌어진다. */
+  /* gap 속성은(display: flex 요소에서만 사용 가능하다.) */
+
+  width: 500px;
+  margin: 0 auto;
+}
